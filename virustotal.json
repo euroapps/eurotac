@@ -1,6 +1,11 @@
 {
   "analisados": [
     {
+      "versao": "0.34.8",
+      "visto": "2026-12-25",
+      "sha256": "b8a39c2086cb1ac0f09429b936d3f0444389f88020df1ab6ec6a4533ec63b215"
+    },
+    {
       "versao": "0.34.7",
       "visto": "2026-12-24",
       "sha256": "f3d81a6022176e1e3159eaf12c6a4f5e04325b6ee9219e21c9cbc1c4d32bbfdc"
